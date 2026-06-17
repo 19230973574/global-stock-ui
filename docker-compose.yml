@@ -1,0 +1,9 @@
+services:
+  global-stock-ui:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: global-stock-ui
+    restart: always
+    ports:
+      - "${APP_PORT:-3000}:80"

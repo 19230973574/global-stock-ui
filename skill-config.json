@@ -1,0 +1,75 @@
+{
+  "name": "create-react-marketflow-app",
+  "description": "创建一个基于 React + TypeScript + Vite + Tailwind CSS + Shadcn UI + React Router 的现代化市场数据平台项目，包含完整的架构分层和页面路由系统。",
+  "version": "1.0.0",
+  "author": "MarketFlow",
+  "categories": ["web", "react", "typescript", "tailwind", "shadcn"],
+  "dependencies": {
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "react-router-dom": "^6.20.0",
+    "class-variance-authority": "^0.7.0",
+    "clsx": "^2.0.0",
+    "tailwind-merge": "^2.0.0"
+  },
+  "devDependencies": {
+    "@types/react": "^18.2.0",
+    "@types/react-dom": "^18.2.0",
+    "@vitejs/plugin-react": "^4.2.0",
+    "autoprefixer": "^10.4.16",
+    "postcss": "^8.4.32",
+    "tailwindcss": "^3.3.6",
+    "typescript": "^5.2.0",
+    "vite": "^5.0.0"
+  },
+  "features": [
+    "完整的前端架构分层（组件层/区块层/页面层/业务逻辑层/数据层/类型层/工具层）",
+    "React Router 路由系统，包含首页、产品页、API页、价格页、文档页",
+    "Shadcn UI 组件集成（Button、Card、Badge）",
+    "Tailwind CSS 深色主题配置",
+    "实时数据更新的 Hooks 实现",
+    "响应式设计和动画效果",
+    "导航栏当前页高亮"
+  ],
+  "pages": [
+    {
+      "path": "/",
+      "name": "首页",
+      "description": "展示实时股票数据、市场覆盖、API演示和价格方案"
+    },
+    {
+      "path": "/products",
+      "name": "产品页",
+      "description": "详细介绍所有产品和服务"
+    },
+    {
+      "path": "/api",
+      "name": "API页",
+      "description": "API文档和代码示例"
+    },
+    {
+      "path": "/pricing",
+      "name": "价格页",
+      "description": "价格方案和功能对比"
+    },
+    {
+      "path": "/docs",
+      "name": "文档页",
+      "description": "文档中心和帮助资源"
+    }
+  ],
+  "architecture": {
+    "components": "UI组件和业务组件",
+    "sections": "页面区块组件",
+    "pages": "完整页面组件",
+    "hooks": "业务逻辑Hooks",
+    "data": "数据文件",
+    "types": "TypeScript类型定义",
+    "lib": "工具函数"
+  },
+  "commands": {
+    "dev": "npm run dev",
+    "build": "npm run build",
+    "preview": "npm run preview"
+  }
+}
